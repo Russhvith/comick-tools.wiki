@@ -1,6 +1,6 @@
 # Updating
 
-The version is shown at the top right of the page, for example **v0.2.0**. What changed in each version is on the homepage and in the [changelog](https://github.com/Russhvith/comick-tools/blob/main/CHANGELOG.md).
+The version is shown at the top right of the page, for example **v1.0.0**. What changed in each version is on the homepage and in the [changelog](https://github.com/Russhvith/comick-tools/blob/main/CHANGELOG.md).
 
 ## If you downloaded it with git
 

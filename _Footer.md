@@ -1,0 +1,1 @@
+[ComicK Tools](https://github.com/Russhvith/comick-tools) · Free software under the [GNU GPL v3](https://github.com/Russhvith/comick-tools/blob/main/LICENSE) · Help: Discord **@russhvith** or **me@russhvithdesign.in**
